@@ -1,4 +1,4 @@
-**Indonesia** | [English](./README.en.md)
+**Indonesia** | [English](./README.md)
 
 # Early-Fire-Detector
 
