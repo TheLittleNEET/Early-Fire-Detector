@@ -71,3 +71,6 @@ int gasThreshold   = 500;  // ambang batas gas (MQ-6)
 
 - Nilai threshold bersifat awal dan perlu **dikalibrasi** karena pembacaan sensor MQ dipengaruhi suhu, kelembapan, dan lama pemanasan.
 - Proyek ini adalah prototipe untuk pembelajaran dan **bukan pengganti** alat deteksi kebakaran bersertifikat.
+
+## Demo
+https://youtu.be/6OvZXrAInAo
