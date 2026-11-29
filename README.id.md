@@ -1,3 +1,5 @@
+**Indonesia** | [English](./README.en.md)
+
 # Early-Fire-Detector
 
 ## Authors
