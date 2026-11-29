@@ -1,8 +1,8 @@
 **Indonesia** | [English](README.en.md)
 
-# Early-Fire-Detector
+# Pendeteksi Kebakaran Dini
 
-Detektor dini kebakaran berbasis Arduino yang memantau asap dan gas mudah terbakar menggunakan sensor **MQ-2** dan **MQ-6**, lalu membunyikan **buzzer** dengan nada berbeda untuk tiap jenis bahaya.
+Pendeteksi Kebakaran Dini berbasis Arduino yang memantau asap dan gas mudah terbakar menggunakan sensor **MQ-2** dan **MQ-6**, lalu membunyikan **buzzer** dengan nada berbeda untuk tiap jenis bahaya.
 
 ## Authors
 
