@@ -71,3 +71,6 @@ int gasThreshold   = 500;  // gas threshold (MQ-6)
 
 - The thresholds are initial values and should be **calibrated**, since MQ sensor readings are affected by temperature, humidity, and warm-up time.
 - This project is a learning prototype and is **not a substitute** for a certified fire detection device.
+
+## Demo
+https://youtu.be/6OvZXrAInAo
