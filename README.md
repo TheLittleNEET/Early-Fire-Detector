@@ -8,10 +8,6 @@ Proyek akhir mata kuliah Mikroprosesor dan Mikrokontroler, Kelas Teknik Komputer
 
 ## Authors
 
-- Naufal Arya Pradipta / 235150300111028
-- Adhitya Noer Effendi / 235150307111024
-- Irham Dzaki Alfaruq / 235150037111025
-
 | Profil | Nama | NIM |
 | :---: | :---: | :---: |
 | <a href="https://github.com/naufalpr"><img src="https://github.com/naufalpr.png" width="60" style="border-radius: 50%;" alt="naufalpr" /></a> | Naufal Arya Pradipta | 235150300111028 |
