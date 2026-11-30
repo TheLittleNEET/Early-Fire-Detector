@@ -4,6 +4,8 @@
 
 Pendeteksi Kebakaran Dini berbasis Arduino yang memantau asap dan gas mudah terbakar menggunakan sensor **MQ-2** dan **MQ-6**, lalu membunyikan **buzzer** dengan nada berbeda untuk tiap jenis bahaya.
 
+Proyek akhir mata kuliah Mikroprosesor dan Mikrokontroler, Kelas Teknik Komputer (D), Fakultas Ilmu Komputer, Universitas Brawijaya, 2024.
+
 ## Authors
 
 - Naufal Arya Pradipta / 235150300111028
