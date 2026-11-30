@@ -10,6 +10,12 @@ Pendeteksi Kebakaran Dini berbasis Arduino yang memantau asap dan gas mudah terb
 - Adhitya Noer Effendi / 235150307111024
 - Irham Dzaki Alfaruq / 235150037111025
 
+| Profil | Nama | NIM |
+| :---: | :---: | :---: |
+| <a href="https://github.com/naufalpr"><img src="https://github.com/naufalpr.png" width="60" style="border-radius: 50%;" alt="naufalpr" /></a> | Naufal Arya Pradipta | 235150300111028 |
+| <a href="https://github.com/Adhitya-NE"><img src="https://github.com/Adhitya-NE.png" width="60" style="border-radius: 50%;" alt="Adhitya-NE" /></a> | Adhitya Noer Effendi | 235150307111024 |
+| <a href="https://github.com/TheLittleNEET"><img src="https://github.com/TheLittleNEET.png" width="60" style="border-radius: 50%;" alt="TheLittleNEET" /></a> | Irham Dzaki Alfaruq | 235150307111025 |
+
 ## Fitur
 
 - Deteksi asap menggunakan sensor MQ-2.
