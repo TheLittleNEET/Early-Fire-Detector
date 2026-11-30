@@ -4,6 +4,8 @@
 
 An Arduino-based early fire detector that monitors smoke and flammable gas using **MQ-2** and **MQ-6** sensors, and sounds a **buzzer** with a different tone for each type of hazard.
 
+Final project for the Microprocessor and Microcontroller course, Computer Engineering Class D, Faculty of Computer Science, Universitas Brawijaya, 2024.
+
 ## Authors
 
 - Naufal Arya Pradipta / 235150300111028
